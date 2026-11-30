@@ -676,7 +676,7 @@ Finding bugs, sending pull requests or improving our docs - any contribution is 
 
 ## Tools
 
-Build a classic three.min.js from modern Three.js (r174+). It exposes a global THREE, so you can use it in a plain <script> tag with no bundler or import map.
+Build a classic `three.min.js` from modern Three.js (r175+). It exposes a global `THREE`, so you can use it in a plain `<script>` tag with no bundler or import map.
 
 [umd-three](https://github.com/xizon/umd-three)
 
