@@ -666,7 +666,7 @@ if ( UixModuleInstance.DEMO_MODULE ) UixModuleInstance.DEMO_MODULE.documentReady
 
 基于现代版 Three.js (r174+) 构建经典的 `three.min.js`。它会向全局作用域暴露 `THREE` 对象，因此你无需使用打包工具或导入映射（import map），即可直接在普通的 `<script>` 标签中使用它。
 
-[Three.js Dist Builder](https://github.com/xizon/threejs-dist-builder)
+[umd-three](https://github.com/xizon/umd-three)
 
 
 ## 许可证

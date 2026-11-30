@@ -17,7 +17,7 @@
 
 * New: The swiper example adds a video embedding effect.
 * New: Migrate the threejs version to 175.
-* New: The new tool project `tools/threejs-dist-builder` can be used to generate threejs resource files.
+* New: The new tool project `tools/umd-three` can be used to generate threejs resource files.
 * Tweak: ThreeJS plugin update.
 * Remove: Remove "flexslider" plugin.
 

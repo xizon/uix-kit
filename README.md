@@ -678,7 +678,7 @@ Finding bugs, sending pull requests or improving our docs - any contribution is 
 
 Build a classic three.min.js from modern Three.js (r174+). It exposes a global THREE, so you can use it in a plain <script> tag with no bundler or import map.
 
-[Three.js Dist Builder](https://github.com/xizon/threejs-dist-builder)
+[umd-three](https://github.com/xizon/umd-three)
 
 
 
