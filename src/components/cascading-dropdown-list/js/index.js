@@ -43,6 +43,14 @@ export const CASCADING_DD_LIST = ( ( module, $, window, document ) => {
 			if ( typeof ajaxMethod === typeof undefined ) ajaxMethod = 'POST';
             if ( typeof loadingTmpl === typeof undefined ) loadingTmpl = '<div>loading...</div>';
 
+            // Prevent SSRF / forced requests: only allow same-origin http(s) URLs
+            try {
+                const resolvedAjaxURL = new URL( ajaxURL, window.location.origin );
+                ajaxURL = ( /^https?:$/.test( resolvedAjaxURL.protocol ) && resolvedAjaxURL.origin === window.location.origin ) ? ajaxURL : '';
+            } catch ( e ) {
+                ajaxURL = '';
+            }
+
             
             if (typeof actived === typeof undefined) {
 
